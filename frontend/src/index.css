@@ -1,0 +1,125 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  background-color: #FAFBFF;
+  color: #1A2B4B;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  min-width: 320px;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #FFF7F0 0%, #FFFFFF 40%, #EEF4FF 100%);
+  color: #1A2B4B;
+}
+
+#root {
+  width: 100%;
+}
+
+/* Orange glow utility */
+.glow-orange {
+  box-shadow: 0 0 40px rgba(249, 115, 22, 0.2);
+}
+
+.glow-blue {
+  box-shadow: 0 0 40px rgba(59, 130, 246, 0.2);
+}
+
+/* Mic pulse animation */
+@keyframes mic-pulse {
+
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(249, 115, 22, 0.5);
+  }
+
+  50% {
+    box-shadow: 0 0 0 14px rgba(249, 115, 22, 0);
+  }
+}
+
+.mic-active {
+  animation: mic-pulse 1.5s ease-in-out infinite;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(249, 115, 22, 0.35);
+  border-radius: 3px;
+}
+
+#root {
+  width: 100%;
+}
+
+/* Sarvam-style glow utility */
+.glow-purple {
+  box-shadow: 0 0 40px rgba(139, 92, 246, 0.25);
+}
+
+.glow-orange {
+  box-shadow: 0 0 30px rgba(251, 146, 60, 0.3);
+}
+
+/* Animated gradient border */
+@keyframes borderRotate {
+  from {
+    background-position: 0% 50%;
+  }
+
+  to {
+    background-position: 100% 50%;
+  }
+}
+
+.gradient-border {
+  background: linear-gradient(270deg, #8b5cf6, #f97316, #06b6d4, #8b5cf6);
+  background-size: 400% 400%;
+  animation: borderRotate 6s linear infinite;
+}
+
+/* Mic pulse animation */
+@keyframes mic-pulse {
+
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(249, 115, 22, 0.6);
+  }
+
+  50% {
+    box-shadow: 0 0 0 16px rgba(249, 115, 22, 0);
+  }
+}
+
+.mic-active {
+  animation: mic-pulse 1.5s ease-in-out infinite;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(139, 92, 246, 0.4);
+  border-radius: 3px;
+}
